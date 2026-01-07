@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Espace étudiants</title>
+
+    <!-- Font Awesome (OBLIGATOIRE pour les icônes) -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #eef1f5;
+        }
+
+        /* ===== GRAND TABLEAU ===== */
+        .tableau {
+            width: 90%;
+            max-width: 1000px;
+            margin: 40px auto;
+            background: #fff;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            padding: 30px;
+        }
+
+        /* ===== TITRES ===== */
+        .title {
+            background: #8c8ad3;
+            text-align: center;
+            padding: 12px;
+            font-weight: bold;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+        .a{
+    background-color: #118611;
+    border-color:#18a718;
+    padding: 4px;
+    border-radius: 5px;
+}
+
+
+        .info {
+            background: #1e90ff;
+            color: #fff;
+            padding: 12px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+        }
+
+        /* ===== INPUT GROUP ===== */
+        .input-group {
+            position: relative;
+            margin-bottom: 25px;
+        }
+
+        /* ICÔNES */
+        .input-group i {
+            position: absolute;
+            top: 50%;
+            left: 15px;
+            transform: translateY(-50%);
+            color: #444;
+            font-size: 16px;
+            pointer-events: none;
+        }
+
+        /* CHAMPS */
+        .input-group input {
+            width: 100%;
+            padding: 14px 14px 14px 45px;
+            border: 1px solid #bbb;
+            border-radius: 4px;
+            outline: none;
+            font-size: 15px;
+        }
+
+        .input-group input:focus {
+            border: 2px solid #1e90ff;
+            box-shadow: 0 0 5px rgba(30,144,255,0.4);
+        }
+
+        /* ===== BOUTON LOGIN ===== */
+        .btn-login {
+            float: right;
+            background: #6aa2d8;
+            color: #fff;
+            border: none;
+            padding: 10px 22px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .btn-login:hover {
+            background: #4f8dc9;
+        }
+
+        /* ===== ACTIONS ===== */
+        .actions {
+            margin-top: 40px;
+        }
+
+        .actions button {
+            border: none;
+            padding: 9px 16px;
+            border-radius: 5px;
+            color: #fff;
+            cursor: pointer;
+            margin-right: 6px;
+            font-size: 13px;
+        }
+
+        .forgot { background: #c9833a; }
+        .verify { background: #1f4fff; }
+        .create { background: #3aa65c; }
+
+        .clear {
+            clear: both;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="tableau">
+
+    <div class="title">Espace Étudiants</div>
+
+    <div class="info">
+        Veuillez renseigner le nom de l'utilisateur et le mot de passe
+    </div>
+
+    <form>
+        <!-- USER -->
+        <div class="input-group">
+            <i class="fa-solid fa-user"></i>
+            <input type="text" placeholder="Nom d'utilisateur">
+        </div>
+
+        <!-- PASSWORD -->
+        <div class="input-group">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" placeholder="Mot de passe">
+        </div>
+
+        <button class="btn-login">Se connecter</button>
+        <div class="clear"></div>
+    </form>
+
+    <div class="actions">
+        <button class="forgot">Mot de passe oublié</button>
+        <button class="verify">Vérifier autorisation ?</button>
+        <a class="a"href="compte.html">Créer un compte</button>
+    </div>
+
+</div>
+
+</body>
+</html>
